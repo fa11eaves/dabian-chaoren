@@ -1,0 +1,56 @@
+{
+  "doll_idle": {
+    "pivot_x": 52.0,
+    "pivot_y": 5.0,
+    "w": 117,
+    "h": 285
+  },
+  "doll_scared": {
+    "pivot_x": 102.0,
+    "pivot_y": 5.0,
+    "w": 207,
+    "h": 285
+  },
+  "doll_hit_right": {
+    "pivot_x": 169.7,
+    "pivot_y": 5.0,
+    "w": 198,
+    "h": 285
+  },
+  "doll_dizzy": {
+    "pivot_x": 64.0,
+    "pivot_y": 5.0,
+    "w": 187,
+    "h": 285
+  },
+  "doll_hit_hard": {
+    "pivot_x": 209.4,
+    "pivot_y": 5.0,
+    "w": 221,
+    "h": 285
+  },
+  "doll_messy": {
+    "pivot_x": 64.0,
+    "pivot_y": 5.0,
+    "w": 131,
+    "h": 285
+  },
+  "doll_angry": {
+    "pivot_x": 88.3,
+    "pivot_y": 5.0,
+    "w": 180,
+    "h": 285
+  },
+  "doll_ko": {
+    "pivot_x": 59.4,
+    "pivot_y": 5.0,
+    "w": 138,
+    "h": 285
+  },
+  "doll_upside_down": {
+    "pivot_x": 107.6,
+    "pivot_y": 5.0,
+    "w": 204,
+    "h": 285
+  }
+}
