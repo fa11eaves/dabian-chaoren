@@ -1,6 +1,6 @@
 # 大便超人（4399 经典 1:1 复刻版）
 
-> **声明：本项目完全免费开源（MIT License），仅用于童年怀旧、游戏开发学习与日常解压娱乐，禁止用于任何商业用途。**
+> **声明：本项目完全免费开源（MIT License），仅用于编程学习、童年怀旧与日常解压娱乐，严禁商业用途。详见下方完整免责声明。**
 
 使用 **Python + Pygame (`pygame-ce`)** 在桌面端复刻当年 4399 经典恶搞解压小游戏《大便超人》（致敬经典 Flash 玩法），包含经典自定义名字界面（支持 Windows 中文输入法 IME）、物理单摆悬挂小布偶、湿润拉稀拟音复古音效，以及 **双页共 18 个经典与进阶招式**！
 
@@ -34,7 +34,7 @@
 ## 快速开始
 
 ### 方式一：直接下载免安装版（Windows）
-前往本仓库右侧 **Releases** 页面下载 `大便超人_4399经典复刻版.exe`，双击即可开玩，无需安装 Python。
+前往本仓库右侧 **[Releases](https://github.com/fa11eaves/dabian-chaoren/releases/tag/v1.0.0)** 页面下载 `dabian-chaoren-v1.0.0-win64.exe`，双击即可开玩，无需安装 Python。
 
 ### 方式二：从源码运行
 1. 安装 Python 3.10+ 并安装运行依赖：
@@ -55,8 +55,24 @@ python -m unittest discover -s tests -v
 ### 自行打包单文件 `.exe`
 ```bash
 pip install pyinstaller
-python -m PyInstaller --noconfirm --clean --onefile --windowed --icon "assets\icon.ico" --name "大便超人_4399经典复刻版" --add-data "assets;assets" --exclude-module numpy --exclude-module PIL --exclude-module tkinter --exclude-module matplotlib main.py
+python -m PyInstaller --noconfirm --clean --onefile --windowed --icon "assets\icon.ico" --name "dabian-chaoren-win64" --add-data "assets;assets" --exclude-module numpy --exclude-module PIL --exclude-module tkinter --exclude-module matplotlib main.py
 ```
+
+---
+
+## ⚠️ 免责声明 / Disclaimer
+
+1. **非官方致敬与版权说明**  
+   本项目为个人基于 Python + Pygame 编写的粉丝怀旧学习作品，玩法灵感致敬早期经典 Flash 小游戏《大便超人》（*Doodieman*）。本项目与原作者、原版权方及 4399 等小游戏平台**无任何官方关联或授权关系**。项目代码均为原创编写，音效为算法程序化合成，美术素材未提取或包含原版 `.swf` 资源。如任何权利人认为本项目存在侵犯合法权益之处，请通过本仓库 **Issues** 联系，核实后将在第一时间整改或下架。
+
+2. **免费开源与非商业用途**  
+   本项目基于 [MIT License](LICENSE) **完全免费开源**，仅用于编程学习、技术交流与个人休闲娱乐，**严禁用于任何商业用途、盈利性分发或二次打包收费**。
+
+3. **文明娱乐与使用责任**  
+   游戏包含早期 Flash 风格的夸张搞笑/恶搞元素，内置的“自定义布偶名字”功能仅用于个人解压调侃。**请勿利用本项目对真实个人或机构进行公开羞辱、人身攻击、诽谤、网络暴力或其他违反法律法规及公序良俗的行为。** 因不当使用本项目所引发的一切争议、损失或法律责任，均由使用者自行承担，本项目作者不承担任何连带责任。
+
+4. **按原样提供与安全提示**  
+   本软件按“现状（AS IS）”提供，不作任何明示或暗示的担保。Releases 中提供的 Windows 单文件 `.exe` 由开源工具 PyInstaller 基于本仓库公开源码打包而成，因无商业代码签名可能触发部分杀毒软件或 Windows SmartScreen 误报；如有顾虑，欢迎直接审查源码并通过 `python main.py` 运行或自行本地打包。
 
 ---
 
